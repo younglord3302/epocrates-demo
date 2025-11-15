@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "name": "Aspirin",
+    "description": "An analgesic and anti-inflammatory drug used to relieve pain, reduce inflammation, and lower fever.",
+    "indications": ["Pain relief", "Anti-inflammatory", "Fever reduction"],
+    "interactions": ["Warfarin: May increase risk of bleeding", "Ibuprofen: May reduce effectiveness"],
+    "sideEffects": ["Stomach irritation", "Increased bleeding risk"],
+    "dosage": "325-650 mg every 4-6 hours"
+  },
+  {
+    "id": 2,
+    "name": "Ibuprofen",
+    "description": "A nonsteroidal anti-inflammatory drug (NSAID) used to reduce fever and treat pain or inflammation.",
+    "indications": ["Pain relief", "Inflammation reduction", "Fever reduction"],
+    "interactions": ["Aspirin: May interact with cardiovascular effects", "ACE inhibitors: May reduce effectiveness"],
+    "sideEffects": ["Gastrointestinal upset", "Kidney damage"],
+    "dosage": "200-400 mg every 4-6 hours"
+  },
+  {
+    "id": 3,
+    "name": "Metformin",
+    "description": "An anti-diabetic medication used to treat type 2 diabetes by improving blood sugar control.",
+    "indications": ["Type 2 diabetes management"],
+    "interactions": ["Some diuretics: May potentiate lactic acidosis"],
+    "sideEffects": ["Gastrointestinal upset", "Lactic acidosis risk"],
+    "dosage": "500-1000 mg twice daily"
+  },
+  {
+    "id": 4,
+    "name": "Lisinopril",
+    "description": "An ACE inhibitor used to treat high blood pressure and heart failure.",
+    "indications": ["Hypertension", "Heart failure"],
+    "interactions": ["Potassium supplements: May cause hyperkalemia", "Diuretics: May enhance effects"],
+    "sideEffects": ["Cough", "Dizziness", "Hyperkalemia"],
+    "dosage": "10-40 mg once daily"
+  },
+  {
+    "id": 5,
+    "name": "Atorvastatin",
+    "description": "A statin medication used to lower cholesterol levels and reduce the risk of cardiovascular disease.",
+    "indications": ["High cholesterol", "Prevention of heart disease"],
+    "interactions": ["Fibrates: May increase risk of muscle problems", "CYP3A4 inhibitors: May increase statin levels"],
+    "sideEffects": ["Muscle pain", "Liver damage", "Digestive issues"],
+    "dosage": "10-80 mg once daily"
+  }
+]
